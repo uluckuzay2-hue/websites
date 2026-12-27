@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160528">
+  <title>Edgar X Uluc | Brawl Stars</title>
+  <style>
+    :root{--bg:#10051d;--panel:#1c0b31;--purple:#a855f7;--pink:#ec4899;--text:#fff;--muted:#c9b8d9}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 75% 10%,#45106d 0,transparent 30%),linear-gradient(135deg,#10051d,#170629 55%,#090311);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,92%);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+    .brand{font-weight:1000;letter-spacing:1px;font-size:1.25rem}
+    .brand span{color:#d58aff}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:.95rem}
+    nav a:hover{color:white}
+    .btn{display:inline-block;border:0;border-radius:999px;padding:14px 22px;font-weight:900;background:linear-gradient(90deg,#9333ea,#ec4899);color:white;box-shadow:0 8px 28px #a855f755;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+    .hero{min-height:590px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:28px;padding:55px 0 75px}
+    .eyebrow{display:inline-block;color:#e9c8ff;background:#ffffff12;border:1px solid #ffffff24;padding:8px 13px;border-radius:99px;font-size:.8rem;font-weight:800;letter-spacing:1.5px}
+    h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.93;margin:22px 0;font-weight:1000;letter-spacing:-3px}
+    h1 span{display:block;background:linear-gradient(90deg,#d8a5ff,#ff75c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{color:var(--muted);font-size:1.12rem;line-height:1.7;max-width:540px}
+    .actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:28px}
+    .ghost{padding:13px 20px;border:1px solid #ffffff40;border-radius:999px;font-weight:800}
+    .ghost:hover{background:#ffffff12}
+    .art{position:relative;min-height:430px;display:grid;place-items:center}
+    .orb{position:absolute;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0abfc,#9333ea 48%,#3b0764 75%);filter:drop-shadow(0 0 55px #a855f788)}
+    .character{position:relative;font-size:clamp(9rem,22vw,16rem);filter:drop-shadow(0 20px 12px #0008);transform:rotate(-8deg);z-index:1}
+    .float{position:absolute;z-index:2;background:#1b0a2dcc;border:1px solid #ffffff35;border-radius:16px;padding:13px 16px;font-weight:900;box-shadow:0 12px 35px #0006}
+    .f1{top:45px;right:0;color:#f0c5ff}.f2{bottom:48px;left:0;color:#ff9bd7}
+    section{padding:65px 0}
+    .section-title{text-align:center;font-size:clamp(2rem,4vw,3rem);margin:0 0 12px}
+    .section-sub{text-align:center;color:var(--muted);margin:0 auto 34px;max-width:600px;line-height:1.6}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,#28103f,#180a29);border:1px solid #ffffff1c;border-radius:22px;padding:22px;min-height:190px}
+    .icon{font-size:2rem}.card h3{margin:14px 0 8px}.card p{color:var(--muted);line-height:1.6;margin:0}
+    .video-box{background:linear-gradient(120deg,#37105a,#1a092c);border:1px solid #ffffff25;border-radius:26px;padding:34px;text-align:center}
+    .play{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;background:#ff1744;font-size:2rem;box-shadow:0 0 35px #ff174477}
+    .video-box p{color:var(--muted);line-height:1.6}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+    .about-panel{background:#ffffff0b;border:1px solid #ffffff20;border-radius:24px;padding:28px}
+    .about-panel p{color:var(--muted);line-height:1.8}
+    .tag{display:inline-block;background:#a855f726;color:#e9c8ff;padding:8px 12px;border-radius:99px;margin:5px;font-size:.85rem;font-weight:800}
+    footer{border-top:1px solid #ffffff1a;padding:28px 0;color:#bdaaca;text-align:center;font-size:.9rem}
+    @media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr;text-align:center;padding-top:35px}.lead{margin:auto}.actions{justify-content:center}.art{min-height:330px}.orb{width:260px;height:260px}.cards,.about{grid-template-columns:1fr}.f1{right:4%}.f2{left:4%}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">EDGAR <span>X</span> ULUC</a>
+      <nav><a href="#videolar">Videolar</a><a href="#hakkinda">Kanal hakkında</a><a href="#takim">Takıma katıl</a><a href="#destek">Destekle</a></nav>
+      <a class="btn" href="https://www.youtube.com/results?search_query=Edgar+X+Uluc" target="_blank" rel="noopener">ABONE OL</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">⚡ BRAWL STARS • EDGAR ZAMANI</div>
+          <h1>EDGAR <span>X ULUC</span></h1>
+          <p class="lead">Brawl Stars heyecanı, Edgar enerjisi ve eğlenceli içerikler burada! Yeni videoları kaçırma, ekibe katıl.</p>
+          <div class="actions">
+            <a class="btn" href="https://www.youtube.com/results?search_query=Edgar+X+Uluc" target="_blank" rel="noopener">▶ YOUTUBE KANALINA GİT</a>
+            <a class="ghost" href="#videolar">İçerikleri keşfet ↓</a>
+          </div>
+        </div>
+        <div class="art" aria-label="Edgar temalı mor oyun görseli">
+          <div class="orb"></div><div class="character">🥷</div>
+          <div class="float f1">👑 EDGAR KRAL!</div>
+          <div class="float f2">💜 TAKIMA KATIL</div>
+        </div>
+      </section>
+
+      <section id="videolar">
+        <h2 class="section-title">KANALDA NELER VAR?</h2>
+        <p class="section-sub">Aksiyon, komik anlar ve Brawl Stars mücadeleleri. Sıradaki favori videon burada olabilir!</p>
+        <div class="cards">
+          <article class="card"><div class="icon">🥊</div><h3>Edgar savaşları</h3><p>Heyecanlı kapışmalar ve yakın mücadeleler.</p></article>
+          <article class="card"><div class="icon">😂</div><h3>Komik anlar</h3><p>Oyundan en eğlenceli ve beklenmedik anlar.</p></article>
+          <article class="card"><div class="icon">🏆</div><h3>Oyun meydan okumaları</h3><p>Yeni hedefler, zorlu maçlar ve bolca eğlence.</p></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="video-box">
+          <div class="play">▶</div>
+          <h2 class="section-title">BİR SONRAKİ MACERAYA HAZIR MISIN?</h2>
+          <p>Yeni videolar için kanalı ziyaret et ve abone olmayı unutma!</p>
+          <a class="btn" href="https://www.youtube.com/results?search_query=Edgar+X+Uluc" target="_blank" rel="noopener">🔔 ABONE OL</a>
+        </div>
+      </section>
+
+      <section id="hakkinda">
+        <div class="about">
+          <div>
+            <h2 class="section-title" style="text-align:left">EDGAR X ULUC</h2>
+            <p class="lead">Burası Brawl Stars sevenlerin buluşma noktası. Eğlenceye ortak ol, yorumlarda selam bırak ve topluluğun bir parçası ol!</p>
+          </div>
+          <div class="about-panel">
+            <h3>💜 EKİBE HOŞ GELDİN</h3>
+            <p>Bu site kanalın tanıtım alanı. Video bağlantılarını, sosyal medya hesaplarını ve kanal haberlerini buraya ekleyebilirsin.</p>
+            <span class="tag">#BrawlStars</span><span class="tag">#Edgar</span><span class="tag">#EdgarXUluc</span>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="takim">
+        <h2 class="section-title">TAKIMA KATIL! 💜</h2>
+        <p class="section-sub">Edgar X Uluc ekibine katılmak için sana uygun yöntemi seç!</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">💚</div>
+            <h3>WhatsApp kanalımız</h3>
+            <p>EDGARXULUC | Music kanalına katıl, paylaşımları kaçırma!</p>
+            <a class="btn" style="margin-top:18px" href="https://whatsapp.com/channel/0029VbDJmWi77qVKEI1sny0p" target="_blank" rel="noopener">WHATSAPP'A KATIL</a>
+          </article>
+          <article class="card">
+            <div class="icon">🎮</div>
+            <h3>Oyuncu olarak katıl</h3>
+            <p>Oyuncu adını ve favori savaşçını seçerek takım kartını oluştur.</p>
+            <form id="joinForm" style="display:grid;gap:12px;margin-top:15px;text-align:left">
+              <label for="playerName" style="font-weight:800">Oyuncu adın</label>
+              <input id="playerName" maxlength="20" required placeholder="Örn. EdgarKral"
+                style="padding:13px;border-radius:12px;border:1px solid #ffffff40;background:#10051d;color:white;font:inherit">
+              <label for="brawler" style="font-weight:800">Favori savaşçın</label>
+              <select id="brawler" style="padding:13px;border-radius:12px;border:1px solid #ffffff40;background:#10051d;color:white;font:inherit">
+                <option>Edgar</option><option>Mortis</option><option>Leon</option><option>Fang</option><option>Spike</option><option>Başka</option>
+              </select>
+              <button class="btn" type="submit">TAKIM KARTIMI OLUŞTUR</button>
+            </form>
+            <div id="joinMessage" aria-live="polite" style="display:none;margin-top:15px;padding:14px;border-radius:14px;background:#a855f726;color:#f0d5ff;font-weight:800"></div>
+          </article>
+          <article class="card">
+            <div class="icon">▶️</div>
+            <h3>YouTube desteği</h3>
+            <p>Videoları izle, beğen ve Edgar X Uluc kanalına abone ol!</p>
+            <a class="btn" style="margin-top:18px" href="https://www.youtube.com/results?search_query=Edgar+X+Uluc" target="_blank" rel="noopener">YOUTUBE'A GİT</a>
+          </article>
+        </div>
+        <p class="section-sub" style="margin-top:24px;font-size:.85rem">Oyuncu kartı bu sayfada örnek olarak oluşturulur; bilgiler kaydedilmez veya gönderilmez.</p>
+      </section>
+
+      <section id="destek">
+        <div class="video-box">
+          <h2 class="section-title">BİZİMLE BÜYÜ! 🚀</h2>
+          <p>Bir abone, bir beğeni ve güzel bir yorum kanala destek olur.</p>
+          <a class="btn" href="https://www.youtube.com/results?search_query=Edgar+X+Uluc" target="_blank" rel="noopener">ABONE OL ❤️</a>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Edgar X Uluc • Brawl Stars hayran sayfası</footer>
+  </div>
+
+  <script>
+    document.getElementById('joinForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const name = document.getElementById('playerName').value.trim();
+      const brawler = document.getElementById('brawler').value;
+      const message = document.getElementById('joinMessage');
+      if (!name) return;
+      message.style.display = 'block';
+      message.textContent = `🔥 Hoş geldin ${name}! ${brawler} gücüyle Edgar X Uluc ekibindesin! 💜`;
+    });
+  </script>
+
+</body>
+</html>
